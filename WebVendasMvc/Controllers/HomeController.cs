@@ -13,6 +13,7 @@ namespace WebVendasMvc.Controllers
 
         public IActionResult Privacy()
         {
+            ViewData["Email"] = "matheusrj207@gmail.com";
             return View();
         }
 
