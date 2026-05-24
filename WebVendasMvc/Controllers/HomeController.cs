@@ -1,6 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
 using System.Diagnostics;
-using WebVendasMvc.Models;
+using WebVendasMvc.Models.ViewModels;
 
 namespace WebVendasMvc.Controllers
 {
