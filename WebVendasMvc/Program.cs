@@ -1,4 +1,9 @@
+﻿using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.DependencyInjection;
+using WebVendasMvc.Data;
 var builder = WebApplication.CreateBuilder(args);
+builder.Services.AddDbContext<WebVendasMvcContext>(options =>
+    options.UseSqlServer(builder.Configuration.GetConnectionString("WebVendasMvcContext") ?? throw new InvalidOperationException("Connection string 'WebVendasMvcContext' not found.")));
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();
